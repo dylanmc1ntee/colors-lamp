@@ -6,11 +6,7 @@ let firstName = "";
 let lastName = "";
 
 function doLogin()
-{
-	userId = 0;
-	firstName = "";
-	lastName = "";
-	
+{	
 	let login = document.getElementById("loginName").value;
 	let password = document.getElementById("loginPassword").value;
 //	var hash = md5( password );
@@ -113,7 +109,7 @@ function addColor()
 	let newColor = document.getElementById("colorText").value;
 	document.getElementById("colorAddResult").innerHTML = "";
 
-	let tmp = {color:newColor,userId,userId};
+	let tmp = { color: newColor, userId: userId };
 	let jsonPayload = JSON.stringify( tmp );
 
 	let url = urlBase + '/AddColor.' + extension;
